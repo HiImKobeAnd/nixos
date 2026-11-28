@@ -60,6 +60,7 @@
       freecad
       sunshine
       loupe
+      kdePackages.dolphin
     ];
 
     services.sunshine = {
