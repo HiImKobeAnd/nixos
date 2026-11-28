@@ -8,7 +8,6 @@
       HY3_PATH = "${pkgs.hyprlandPlugins.hy3}/lib/libhy3.so";
     };
     environment.systemPackages = with pkgs; [
-      cosmic-files # File manager GUI
       wl-clipboard # Clipboard
       ddcutil # For external monitor brightness applet
       hyprlandPlugins.hy3 # Hyprland plugin to make tiling feel like Cosmic DE
@@ -17,6 +16,8 @@
       rose-pine-hyprcursor # For cursors
       pulseaudio # For Noctalia plugin: Audio Switcher
       xdg-desktop-portal-hyprland
+      loupe
+      kdePackages.dolphin
     ];
     programs.hyprland = {
       enable = true;

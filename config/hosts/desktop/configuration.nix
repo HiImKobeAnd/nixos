@@ -52,15 +52,11 @@
     environment.systemPackages = with pkgs; [
       opencode
       thunderbird
-      slack
       vlc
       libreoffice
-      pear-desktop
       inputs.kopuz.packages.${pkgs.stdenv.hostPlatform.system}.default
       freecad
       sunshine
-      loupe
-      kdePackages.dolphin
     ];
 
     services.sunshine = {

@@ -151,7 +151,6 @@
       rust.enable = true;
       fish.enable = true;
       elixir.enable = true;
-      docker.enable = true;
       bash.enable = true;
       go.enable = true;
       make.enable = true;
