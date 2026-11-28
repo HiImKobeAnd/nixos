@@ -59,6 +59,7 @@
       inputs.kopuz.packages.${pkgs.stdenv.hostPlatform.system}.default
       freecad
       sunshine
+      loupe
     ];
 
     services.sunshine = {
