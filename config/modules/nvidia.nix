@@ -11,7 +11,7 @@ _: {
         powerManagement.enable = true;
         powerManagement.finegrained = false;
 
-        package = config.boot.kernelPackages.nvidiaPackages.stable;
+        package = config.boot.kernelPackages.nvidiaPackages.new_feature;
       };
     };
     services.xserver.videoDrivers = ["nvidia"];
