@@ -90,11 +90,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1792446739,
-        "narHash": "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE=",
+        "lastModified": 1796144465,
+        "narHash": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "1cec0527bd09074bbee6d4461900ce5d58267217",
+        "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
         "type": "github"
       },
       "original": {
@@ -327,11 +327,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796125631,
-        "narHash": "sha256-og+U6iOsRDrBsjjHFNk4+Uk0n9YANYVS2hSS9g/v9sg=",
+        "lastModified": 1796147953,
+        "narHash": "sha256-HloRzVMIzvp9XSp9c92jU6nA15degHjscmsHW5KyPOo=",
         "ref": "refs/heads/master",
-        "rev": "68a002ecb8d6afeec696ac6596d07e285900aad1",
-        "revCount": 1808,
+        "rev": "6013e655f05847713eb31f6bf291f89b29a86961",
+        "revCount": 1813,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/temidaradev/kopuz"
@@ -596,11 +596,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796096947,
-        "narHash": "sha256-gz6mKcV0TF0PEBp3/vbTybXD/QF3YA2DDcM+1LuG64I=",
+        "lastModified": 1796147305,
+        "narHash": "sha256-T91jY7IaR3+EIYzmCgCIaw1k68ZgATrr35iST+lZm4U=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "6246c873ccb8d6cac6612e81d453d08f68ad6614",
+        "rev": "be84266f12cfd58b3f00284e063685cc2dcd80e5",
         "type": "github"
       },
       "original": {
