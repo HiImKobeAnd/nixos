@@ -38,7 +38,7 @@
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    kopuz.url = "github:temidaradev/kopuz";
+    kopuz.url = "git+https://github.com/temidaradev/kopuz?submodules=1";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./config);
