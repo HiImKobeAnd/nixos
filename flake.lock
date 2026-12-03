@@ -327,11 +327,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796194207,
-        "narHash": "sha256-r0YBUPiEI01tzdvqoujiJi1ClvTqUA7NhY8+hdfOf7U=",
+        "lastModified": 1796263313,
+        "narHash": "sha256-GH0WMSIVYbUJ1854MY1flNkH78lu5DkCR6XZr7SVhzY=",
         "ref": "refs/heads/master",
-        "rev": "da3a4200cae0d93bd4ea06cbc365c4a2677df9a1",
-        "revCount": 1814,
+        "rev": "bfa817eb4331c85ff00b4da7e6173789bafab000",
+        "revCount": 1817,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/temidaradev/kopuz"
@@ -345,11 +345,11 @@
     "kopuz-gpui": {
       "flake": false,
       "locked": {
-        "lastModified": 1796164406,
-        "narHash": "sha256-wJI92s1xsMozz0LjpD3Nan1TnjVC8yyAHjABCyAqyfU=",
+        "lastModified": 1796255708,
+        "narHash": "sha256-rdXvI9q5xyxtY9PrjzD1ukilmEewiiloMirWbnmthSo=",
         "owner": "Kopuz-org",
         "repo": "kopuz-gpui",
-        "rev": "ad8dce0da62517c720e08190996dbe2081b5d061",
+        "rev": "b95324814c4bf1ead5a2e92ceb86a7689a99f7a5",
         "type": "github"
       },
       "original": {
@@ -441,11 +441,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796154296,
-        "narHash": "sha256-KLfXAxIoRqqbThKjrP/t7eVAQekwpkG6iLg4UyTCGXc=",
+        "lastModified": 1796225740,
+        "narHash": "sha256-SAA5WEWdVdTFFNEjCNBgDYsEd9K1Tub4QfVPJ9ymKO0=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "2532c00f6eb6fc3be3036156446a0a6b2d616142",
+        "rev": "a85fabc0eaeae46aa36e10ef8966fed75a966244",
         "type": "github"
       },
       "original": {
@@ -596,11 +596,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796151197,
-        "narHash": "sha256-kjYkw1SZ73ptXPO+kbPkuxM4OfODvm9jBu6xYmOErVg=",
+        "lastModified": 1796303835,
+        "narHash": "sha256-3izzw2TxDvuwv5XV2Y8rpxa3mPkuzlRkyRot1wQq0mk=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "08c4d509483e66b83da15a3db511307bb5b8ffad",
+        "rev": "2ade1c4a6c1ca9a5e1d526a3b90461afa7817d8c",
         "type": "github"
       },
       "original": {
@@ -643,11 +643,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796154421,
-        "narHash": "sha256-s8CWzWubnhhStUpq478VD0RUujxd1RlR2Xevf1els4A=",
+        "lastModified": 1796224063,
+        "narHash": "sha256-2+JsZxR3GzRDrThGKZOyG+LMeAfH0stib7RLyY8xbZ0=",
         "owner": "notashelf",
         "repo": "nvf",
-        "rev": "023d0142494ae6a62e6ae41e757fbc12be1271c9",
+        "rev": "9dc5dde27c3b41162f0762d6ad216e611c323379",
         "type": "github"
       },
       "original": {
@@ -702,11 +702,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795471345,
-        "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
+        "lastModified": 1796303628,
+        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
         "type": "github"
       },
       "original": {
