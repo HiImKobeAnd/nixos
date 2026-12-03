@@ -12,11 +12,11 @@ _: {
       # wine
       # ];
       # })
-      # (heroic.override {
-      # extraPkgs = pkgs: [
-      # pkgs.gamescope
-      # ];
-      # })
+      (heroic.override {
+        extraPkgs = pkgs: [
+          pkgs.gamescope
+        ];
+      })
     ];
   };
 }
