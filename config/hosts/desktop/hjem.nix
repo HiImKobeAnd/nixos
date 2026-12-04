@@ -49,6 +49,7 @@
           confirm-close-surface = false
           theme = noctalia
           shell-integration = fish
+          command = /run/current-system/sw/bin/fish
         '';
       };
     };
