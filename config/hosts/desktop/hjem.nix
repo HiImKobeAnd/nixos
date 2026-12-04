@@ -44,6 +44,12 @@
           [general]
           import = ["~/.config/alacritty/themes/noctalia.toml"]
         '';
+        "ghostty/config.ghostty".clobber = true;
+        "ghostty/config.ghostty".text = ''
+          confirm-close-surface = false
+          theme = noctalia
+          shell-integration = fish
+        '';
       };
     };
   };
