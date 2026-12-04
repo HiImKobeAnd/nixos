@@ -1,7 +1,7 @@
 _: {
   flake.nixosModules.terminal = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [
-      alacritty
+      ghostty
       fzf
     ];
     programs = {
