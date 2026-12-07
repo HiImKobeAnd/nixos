@@ -25,6 +25,7 @@ _: {
       ];
       kernelParams = [
         "mem_sleep_default=deep"
+        "amd_iommu=on"
       ];
       loader.systemd-boot.enable = true;
       loader.efi.canTouchEfiVariables = true;
