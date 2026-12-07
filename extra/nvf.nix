@@ -168,6 +168,7 @@
       # sql.enable = true;
       css.enable = true;
       toml.enable = true;
+      clang.enable = true;
     };
 
     binds.whichKey.register = lib.mkForce {
