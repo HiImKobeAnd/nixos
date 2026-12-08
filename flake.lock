@@ -326,11 +326,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796644734,
-        "narHash": "sha256-0BjwkO3FRUwC/ULOW21dEJFgRot3zB1rXAz5UzwHt2o=",
+        "lastModified": 1796657988,
+        "narHash": "sha256-RDLnRHpJs2lr8mcTs7mF+QXmWa3be+yInSYaCS/kFq8=",
         "ref": "refs/heads/master",
-        "rev": "43a4a5863cf2017d2fd11274dd99db3029452bf2",
-        "revCount": 1836,
+        "rev": "8f335ded61cba9758e390a23de66c6e54b059b89",
+        "revCount": 1838,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/temidaradev/kopuz"
@@ -424,11 +424,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796638259,
-        "narHash": "sha256-5y8eC909OLQqm4dxr04wtSTnXQG7GY118GuTPYkHomE=",
+        "lastModified": 1796723926,
+        "narHash": "sha256-zVlcbV/9XDVbeGi9VMfnUzEO8vZjcXK4pYg9Nu/jFS0=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "91833688df30fcad62cc0856d04fbbb710614ce7",
+        "rev": "dc920c66f4f81e293927c2bd8ad031664c95d299",
         "type": "github"
       },
       "original": {
@@ -579,11 +579,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796582216,
-        "narHash": "sha256-bnb2z6BLFjnlg7gnnVTHKgpLlskL84uEVk//5+IFAVk=",
+        "lastModified": 1796736917,
+        "narHash": "sha256-cYii5OGvs1KscSM72T1zr0BuTxSM6OyaRiGtIzCTwxs=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "6025fe656ae5252df03e668aa072f4f1b9a13b5c",
+        "rev": "e0a4374110154eda3c0d012f70a4e375f0f33a27",
         "type": "github"
       },
       "original": {
