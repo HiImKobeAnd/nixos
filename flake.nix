@@ -39,6 +39,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     kopuz.url = "git+https://github.com/temidaradev/kopuz?submodules=1";
+    nixpkgs-pr-593389 = {
+      url = "github:NixOS/nixpkgs/pull/593389/head";
+      flake = false;
+    };
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./config);
