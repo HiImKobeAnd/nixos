@@ -57,6 +57,7 @@
       inputs.kopuz.packages.${pkgs.stdenv.hostPlatform.system}.default
       freecad
       sunshine
+      rusty-path-of-building
     ];
 
     services.sunshine = {
