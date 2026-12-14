@@ -46,6 +46,12 @@
       virtualHosts."cloud.${domain}" = {
         forceSSL = true;
         useACMEHost = domain;
+        locations."= /.well-known/openid-configuration" = {
+          priority = 100;
+          extraConfig = ''
+            rewrite ^ /index.php/.well-known/openid-configuration last;
+          '';
+        };
         extraConfig = ''
           add_header Strict-Transport-Security "max-age=15552000; includeSubDomains" always;
         '';
