@@ -52,7 +52,6 @@
       };
       virtualHosts."photos.${domain}" = {
         forceSSL = true;
-        proxyWebsockets = true;
         useACMEHost = domain;
         extraConfig = ''
           client_max_body_size 50000M;
