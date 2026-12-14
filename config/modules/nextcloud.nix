@@ -37,7 +37,7 @@ _: {
         appstoreEnable = true;
         extraAppsEnable = true;
         extraApps = {
-          inherit (pkgs.nextcloud35Packages.apps) calendar contacts tasks;
+          inherit (pkgs.nextcloud35Packages.apps) calendar contacts tasks oidc;
         };
       };
       postgresql = {
