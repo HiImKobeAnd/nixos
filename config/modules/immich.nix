@@ -7,7 +7,7 @@ _: {
     services = {
       immich = {
         enable = true;
-        hostName = "photos.home.hiimkobeand.net";
+        host = "photos.home.hiimkobeand.net";
       };
     };
   };
