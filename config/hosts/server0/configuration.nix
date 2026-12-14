@@ -12,6 +12,7 @@
       self.nixosModules.default-locale
       self.nixosModules.ssh
       self.nixosModules.nextcloud
+      self.nixosModules.immich
       self.nixosModules.tailscale
       inputs.sops-nix.nixosModules.sops
     ];
@@ -47,6 +48,17 @@
         useACMEHost = domain;
         extraConfig = ''
           add_header Strict-Transport-Security "max-age=15552000; includeSubDomains" always;
+        '';
+      };
+      virtualHosts."photos.${domain}" = {
+        forceSSL = true;
+        proxyWebsockets = true;
+        useACMEHost = domain;
+        extraConfig = ''
+          client_max_body_size 50000M;
+          proxy_read_timeout   600s;
+          proxy_send_timeout   600s;
+          send_timeout         600s;
         '';
       };
     };
