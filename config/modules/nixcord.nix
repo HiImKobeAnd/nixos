@@ -10,18 +10,19 @@
       discord.phoenix = {
         enable = true;
         clientMod = "sunbird";
+        sunbird.themes.gruvbox.file = ../../materialgruvbox-2.theme.css;
       };
 
       user = "hiimkobeand";
       config = {
-        themeLinks = [
+        enabledThemeLinks = [
           "https://raw.githubusercontent.com/Costeer/Gruvbox-Material-Themes/refs/heads/main/Discord%20Theme/materialgruvbox-2.theme.css"
         ];
+        frameless = true;
+
         plugins = {
-          fakeNitro = {
-            enable = true;
-            enableStreamQualityBypass = true;
-          };
+          fakeNitro.enable = true;
+          fakeNitro.enableStreamQualityBypass = true;
           messageClickActions.enable = true;
           shikiCodeblocks.enable = true;
           volumeBooster.enable = true;
