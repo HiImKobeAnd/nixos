@@ -10,7 +10,7 @@
       discord.phoenix = {
         enable = true;
         clientMod = "sunbird";
-        sunbird.themes.gruvbox.file = ../../materialgruvbox-2.theme.css;
+        sunbird.themes.gruvbox.file = ../../gruvbox-dark-1.0.0.theme.css;
       };
 
       user = "hiimkobeand";
