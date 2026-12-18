@@ -10,12 +10,12 @@
       discord.phoenix = {
         enable = true;
         clientMod = "sunbird";
-        sunbird.themes.gruvbox.file = ../../gruvbox-dark-1.0.0.theme.css;
+        sunbird.themes.gruvbox.file = ../../extra/discord-themes/sunbird-gruvbox-dark.theme.css;
       };
 
       user = "hiimkobeand";
       config = {
-        themes.gruvbox = ../../gruvbox-dark-1.0.0.theme.css;
+        themes.gruvbox = ../../extra/discord-themes/electron-gruvbox.theme.css;
         enabledThemes = [
           "gruvbox"
         ];
