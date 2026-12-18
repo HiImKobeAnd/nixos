@@ -47,6 +47,7 @@
       self.nixosModules.deploy-rs
       inputs.sops-nix.nixosModules.sops
       self.hjemModules.desktop
+      inputs.eh.nixosModules.default
     ];
 
     environment.systemPackages = with pkgs; [
@@ -59,6 +60,8 @@
       sunshine
       rusty-path-of-building
     ];
+
+    programs.eh.enable = true;
 
     services.sunshine = {
       enable = true;

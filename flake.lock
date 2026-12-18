@@ -103,6 +103,26 @@
         "type": "github"
       }
     },
+    "eh": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795182909,
+        "narHash": "sha256-50LugmrpTHc49o3FUbqCvi0/VSt7a0bFsCVYRN0Cj8U=",
+        "owner": "notashelf",
+        "repo": "eh",
+        "rev": "eacaf59c37a539b08ff438b29738276f5b11d8d0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "notashelf",
+        "repo": "eh",
+        "type": "github"
+      }
+    },
     "firefox-gnome-theme": {
       "flake": false,
       "locked": {
@@ -325,11 +345,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797291116,
-        "narHash": "sha256-KoKdj9dtXwtXQ1zsizEZmrsFZZ40Lq4LUwCY4KgnZYY=",
+        "lastModified": 1797455244,
+        "narHash": "sha256-s5fH3jtSi7ZlPFqxyR9yszEttSwkqPT/WZzcMvX4DYw=",
         "ref": "refs/heads/master",
-        "rev": "9c48d2d117544807ec6f1ab8be4f39b93f18252c",
-        "revCount": 1855,
+        "rev": "1d53905e52bb239b5777b9308d8eb0fb1f0685df",
+        "revCount": 1857,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/temidaradev/kopuz"
@@ -407,11 +427,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797395774,
-        "narHash": "sha256-cBvhODN6oLahQN5qVGiPF0yQZEDvz+75AWDK9j+dSrA=",
+        "lastModified": 1797501969,
+        "narHash": "sha256-Zol4FQc92h/ieo9Pao3xMUYaLBCz+E3CjKYz/7UB994=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "0d3d742907b0f6f6bf9c5d1d2b68812a6dd704a6",
+        "rev": "35a85f35f8a0bd99a5a8650059f844759ed69e15",
         "type": "github"
       },
       "original": {
@@ -579,11 +599,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797373708,
-        "narHash": "sha256-eURcGtdnj8YLVGjoB5orWZ8SoG6FuAKyuvsUfB+itVg=",
+        "lastModified": 1797479851,
+        "narHash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "2620481879140a3346a0228abbf736feb42ec338",
+        "rev": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
         "type": "github"
       },
       "original": {
@@ -642,6 +662,7 @@
     "root": {
       "inputs": {
         "deploy-rs": "deploy-rs",
+        "eh": "eh",
         "flake-parts": "flake-parts",
         "helium": "helium",
         "hjem": "hjem",

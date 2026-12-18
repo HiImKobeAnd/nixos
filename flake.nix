@@ -43,6 +43,10 @@
       url = "github:NixOS/nixpkgs/pull/593389/head";
       flake = false;
     };
+    eh = {
+      url = "github:notashelf/eh";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./config);
