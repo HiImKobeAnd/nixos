@@ -37,7 +37,7 @@
             clear-urls.enable = true;
             desktop-themes = {
               enable = true;
-              theme = "gruvbox";
+              theme = "file:gruvbox.theme.css";
             };
             fakenitro.enable = true;
             hide-composer-buttons.enable = true;
