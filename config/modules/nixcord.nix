@@ -34,6 +34,10 @@
             anonymise-file-names.enable = true;
             bigger-stream-preview.enable = true;
             clear-urls.enable = true;
+            desktop-themes = {
+              enable = true;
+              theme = "gruvbox";
+            };
             fakenitro.enable = true;
             hide-composer-buttons.enable = true;
             native-titlebar.enable = true;
