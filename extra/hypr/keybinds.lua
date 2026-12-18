@@ -10,7 +10,6 @@ hl.bind(mod .. " + T", hl.dsp.exec_cmd(apps.terminal))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd(apps.browser))
 hl.bind(mod .. " + O", hl.dsp.exec_cmd(apps.notes))
 hl.bind(mod .. " + E", hl.dsp.exec_cmd(apps.mail))
-hl.bind(mod .. " + P", hl.dsp.exec_cmd(apps.planning))
 hl.bind(mod .. " + A", hl.dsp.exec_cmd("anki"))
 hl.bind(mod .. " + Z", hl.dsp.exec_cmd("zotero"))
 
@@ -87,12 +86,16 @@ hl.bind(mod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 ---- MISC ----
 --------------
 
-hl.bind("XF86TouchpadOn", hl.dsp.send_shortcut({ mods = "CTRL SHIFT", key = "m", window = "class:vesktop" }))
-hl.bind("XF86TouchpadToggle", hl.dsp.send_shortcut({ mods = "CTRL SHIFT", key = "d", window = "class:vesktop" }))
+hl.bind(
+  "XF86TouchpadOn",
+  hl.dsp.send_shortcut({ mods = "CTRL SHIFT", key = "m", window = "class:^(vesktop|com\\.discord\\.libdiscord)$" })
+)
+hl.bind(
+  "XF86TouchpadToggle",
+  hl.dsp.send_shortcut({ mods = "CTRL SHIFT", key = "d", window = "class:^(vesktop|com\\.discord\\.libdiscord)$" })
+)
 
 hl.bind("Print", hl.dsp.exec_cmd(ipc .. "screenshot-region"))
 hl.bind("CTRL + Print", hl.dsp.exec_cmd(ipc .. "screenshot-fullscreen"))
 hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ipc .. "brightness-up 20"), { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down 20"), { locked = true, repeating = true })
-
-hl.bind(mod .. " + Space", hl.dsp.exec_cmd(apps.planning .. ".quick-add"))

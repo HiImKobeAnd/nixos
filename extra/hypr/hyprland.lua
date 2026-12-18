@@ -85,6 +85,8 @@ hl.config({
   },
 })
 
+hl.exec_cmd("fcitx5 -d")
+
 ---- WINDOWS AND WORKSPACES ----
 
 local suppressMaximizeRule = hl.window_rule({
