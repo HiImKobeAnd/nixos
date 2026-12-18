@@ -8,6 +8,15 @@
  */
 :root {
   --bg-tertiary: #1d2021;
+  --bg-secondary: #32302f;
+  --bg-primary: #3c3836;
+  --bg-elevated: #32302f;
+  --accent-color: #83a598;
+  --text-normal: #ddc7a1;
+  --text-muted: #928374;
+  --ui-border-color: #504945;
+
+  --bg-tertiary: #1d2021;
   /* --bg-secondary: #32302f; */
   /* --bg-primary: #3c3836; */
   --bg-secondary: #9d0006;
