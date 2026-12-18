@@ -29,6 +29,17 @@
           dearrow.hideButton = true;
           clearUrls.enable = true;
           webScreenShareFixes.enable = true;
+          sunbird = {
+            anonymise-file-names.enable = true;
+            bigger-stream-preview.enable = true;
+            clear-urls.enable = true;
+            fakenitro.enable = true;
+            hide-composer-buttons.enable = true;
+            native-titlebar.enable = true;
+            no-ads.enable = true;
+            no-telemetry.enable = true;
+            taptap.enable = true;
+          };
         };
       };
     };
