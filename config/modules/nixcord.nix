@@ -15,8 +15,9 @@
 
       user = "hiimkobeand";
       config = {
-        enabledThemeLinks = [
-          "https://raw.githubusercontent.com/Costeer/Gruvbox-Material-Themes/refs/heads/main/Discord%20Theme/materialgruvbox-2.theme.css"
+        themes.gruvbox = ../../gruvbox-dark-1.0.0.theme.css;
+        enabledThemes = [
+          "gruvbox"
         ];
         frameless = true;
 
