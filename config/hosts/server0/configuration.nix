@@ -37,6 +37,7 @@
       };
     };
 
+    services.avahi.enable = true;
     services.nginx = {
       enable = true;
       recommendedProxySettings = true;
