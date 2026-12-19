@@ -51,6 +51,11 @@
           shell-integration = fish
           command = /run/current-system/sw/bin/fish
         '';
+        "jj/config.toml".text = ''
+          [user]
+          name = "Hiimkobeand"
+          email = "hiimkobeand@gmail.com"
+        '';
       };
     };
   };

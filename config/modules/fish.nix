@@ -14,6 +14,7 @@ _: {
         interactiveShellInit = ''
           set -U fish_greeting
           set fish_prompt_pwd_dir_length 0
+          jj util completion fish | source
         '';
       };
     };
