@@ -71,6 +71,8 @@
       autoStart = false;
     };
 
+    networking.firewall.allowedTCPPorts = [62212];
+
     # Secrets
     sops = {
       defaultSopsFile = ../../../secrets/secrets.yaml;

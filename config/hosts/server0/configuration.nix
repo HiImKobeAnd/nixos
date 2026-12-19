@@ -37,6 +37,8 @@
       };
     };
 
+    networking.firewall.allowedTCPPorts = [62212];
+
     services = {
       avahi = {
         enable = true;
