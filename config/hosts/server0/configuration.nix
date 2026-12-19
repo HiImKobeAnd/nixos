@@ -42,6 +42,7 @@
         enable = true;
         settings.publish.disable-user-service-publishing = false;
         settings.publish.disable-publishing = false;
+        services.avahi.settings.publish.publish-addresses = true;
         nssmdns4 = true;
         nssmdns6 = true;
         openFirewall = true;
