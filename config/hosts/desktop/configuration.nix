@@ -59,6 +59,7 @@
       freecad
       sunshine
       rusty-path-of-building
+      antigravity-hub
     ];
 
     programs.eh.enable = true;
