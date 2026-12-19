@@ -148,7 +148,10 @@
         enable = true;
         lsp.servers = ["nixd"];
       };
-      rust.enable = true;
+      rust = {
+        enable = true;
+        format.enable = true;
+      };
       typescript.enable = true;
       fish.enable = true;
       elixir.enable = true;
