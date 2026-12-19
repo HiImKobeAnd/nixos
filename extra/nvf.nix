@@ -92,8 +92,25 @@
 
     ui = {
       borders.enable = true;
-      ui2.enable = true;
+      # Temporary workaround for NotAShelf/nvf#1894 (nvim 0.13 removed msg.msg.timeout & msg.cmd.height from ui2)
+      ui2.enable = false;
     };
+    luaConfigRC.ui2-workaround =
+      /*
+      lua
+      */
+      ''
+        vim.opt.messagesopt:append({ 'maxheight:50', 'timeout:4000' })
+        require('vim._core.ui2').enable({
+          enable = true,
+          msg = {
+            dialog = { height = 0.5 },
+            msg = { height = 0.5 },
+            pager = { height = 1 },
+            targets = 'cmd',
+          },
+        })
+      '';
 
     vendoredKeymaps.enable = false;
 

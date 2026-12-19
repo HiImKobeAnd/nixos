@@ -37,39 +37,46 @@
       };
     };
 
-    services.avahi.enable = true;
-    services.nginx = {
-      enable = true;
-      recommendedProxySettings = true;
-      recommendedTlsSettings = true;
-      defaultListenAddresses = [vpnIP];
+    services = {
+      avahi = {
+        enable = true;
+        settings.publish.disable-user-service-publishing = false;
+        settings.publish.disable-publishing = false;
+      };
 
-      virtualHosts."cloud.${domain}" = {
-        forceSSL = true;
-        useACMEHost = domain;
-        locations."= /.well-known/openid-configuration" = {
-          priority = 100;
+      nginx = {
+        enable = true;
+        recommendedProxySettings = true;
+        recommendedTlsSettings = true;
+        defaultListenAddresses = [vpnIP];
+
+        virtualHosts."cloud.${domain}" = {
+          forceSSL = true;
+          useACMEHost = domain;
+          locations."= /.well-known/openid-configuration" = {
+            priority = 100;
+            extraConfig = ''
+              rewrite ^ /index.php/.well-known/openid-configuration last;
+            '';
+          };
           extraConfig = ''
-            rewrite ^ /index.php/.well-known/openid-configuration last;
+            add_header Strict-Transport-Security "max-age=15552000; includeSubDomains" always;
           '';
         };
-        extraConfig = ''
-          add_header Strict-Transport-Security "max-age=15552000; includeSubDomains" always;
-        '';
-      };
-      virtualHosts."photos.${domain}" = {
-        forceSSL = true;
-        useACMEHost = domain;
-        locations."/" = {
-          proxyPass = "http://127.0.0.1:${toString config.services.immich.port}";
-          proxyWebsockets = true;
+        virtualHosts."photos.${domain}" = {
+          forceSSL = true;
+          useACMEHost = domain;
+          locations."/" = {
+            proxyPass = "http://127.0.0.1:${toString config.services.immich.port}";
+            proxyWebsockets = true;
+          };
+          extraConfig = ''
+            client_max_body_size 50000M;
+            proxy_read_timeout   600s;
+            proxy_send_timeout   600s;
+            send_timeout         600s;
+          '';
         };
-        extraConfig = ''
-          client_max_body_size 50000M;
-          proxy_read_timeout   600s;
-          proxy_send_timeout   600s;
-          send_timeout         600s;
-        '';
       };
     };
 
