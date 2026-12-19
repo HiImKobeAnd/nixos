@@ -42,6 +42,7 @@
         enable = true;
         settings.publish.disable-user-service-publishing = false;
         settings.publish.disable-publishing = false;
+        nssmdns4 = true;
       };
 
       nginx = {
