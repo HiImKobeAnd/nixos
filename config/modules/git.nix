@@ -3,7 +3,7 @@ _: {
     environment.systemPackages = [
       pkgs.gh
       pkgs.delta
-      pkgs.jj
+      pkgs.jujutsu
     ];
     programs.git = {
       enable = true;
