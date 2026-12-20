@@ -12,7 +12,10 @@
       url = "github:nix-community/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    nixcord.url = "github:4evy/nixcord";
+    nixcord = {
+      url = "github:4evy/nixcord";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     nvf = {
       url = "github:notashelf/nvf";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -29,7 +32,10 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    deploy-rs.url = "github:serokell/deploy-rs";
+    deploy-rs = {
+      url = "github:serokell/deploy-rs";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -38,10 +44,9 @@
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    kopuz.url = "git+https://github.com/temidaradev/kopuz?submodules=1";
-    nixpkgs-pr-593389 = {
-      url = "github:NixOS/nixpkgs/pull/593389/head";
-      flake = false;
+    kopuz = {
+      url = "git+https://github.com/temidaradev/kopuz?submodules=1";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
     eh = {
       url = "github:notashelf/eh";
