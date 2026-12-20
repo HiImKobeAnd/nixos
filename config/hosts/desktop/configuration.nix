@@ -89,6 +89,7 @@
         addons = with pkgs; [fcitx5-mozc fcitx5-gtk];
       };
     };
+    time.hardwareClockInLocalTime = true;
 
     environment.sessionVariables = {
       QT_IM_MODULE = "fcitx";
